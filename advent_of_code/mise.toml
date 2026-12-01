@@ -4,3 +4,11 @@ AOC_COOKIE = { age = "YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBGcEpjeWNuSmNlM1
 [tasks.new]
 description = "Scaffold today's Advent of Code day (fetches puzzle input and example)"
 run = 'gleam run new "$(date +%-d)" --example --year=2026 --fetch'
+
+[tasks.example]
+description = "Run today's Advent of Code sample"
+run = 'gleam run run "$(date +%-d)" --example --year=2026'
+
+[tasks.now]
+description = "Run today's Advent of Code"
+run = 'gleam run run "$(date +%-d)" --year=2026'
